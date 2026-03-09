@@ -1,0 +1,56 @@
+<html>
+<head>
+<title>PRACTICAL 05</title>
+</head>
+<body>
+<h1 ALIGN="center">RESUME<br></h1>
+<h2>ALVIYA SHEIKH</h2>
+<p>Email: alviyansheikh@gmail.com</p>
+<p>Phone: +91- 7840989264</p>
+<p>Address: Saoner,India</p>
+<img src="C:\Users\Nazim Sheikh\OneDrive\Desktop"align="right"height="200"width="200">
+<hr>
+<h2>Career Objective</h2>
+<p>
+To obtain a challenging position where I can use my skills and grow professionally.
+</p>
+<hr>
+<h2>Education</h2>
+<table border="1">
+<tr>
+<th>Qualification</th>
+<th>Institute</th>
+<th>Percentage</th>
+</tr>
+<tr>
+<td>Bachelor Degree</td>
+<td>SB Jain Institute</td>
+</tr>
+<tr>
+<td>12th</td>
+<td>Saraswat College Of Science</td>
+<td>62</td>
+</tr>
+</table>
+<hr>
+<h2>Skills</h2>
+<ul>
+<li>HTML</li>
+<li>C</li>
+<li>C++</li>
+</ul>
+<hr>
+<h2>Projects</h2>
+<p><b>Resume Creation</b></p>
+<p>A simple resume developed using HTML and basic programming.</p>
+<hr>
+<h2>Personal Details</h2>
+<p>Father's Name: Nazim Sheikh</p>
+<p>Date Of Birth: 18/10/2006</p>
+<p>Nationality:Indian</p>
+<hr>
+<p>Date:09/03/2026</p>
+<p>Place:Saoner</p>
+<p><b>Signature:A.sheikh</b></p>
+</body>
+</html>
